@@ -13,26 +13,6 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 
 📁 Repository Structure
 
-(Add your assignment files and their descriptions here.)
-
-▶️ How to Run
-
-Compile your C program:
-
-gcc filename.c -o output
-
-Run the program:
-
-./output
-
-🎯 Learning Outcomes
-
-- Understanding C programming fundamentals
-- Developing logical thinking
-- Learning debugging techniques
-- Understanding file handling
-- Improving problem-solving skills
-- PPS-Self-Learning/
 │
 ├── README.md
 │
@@ -56,3 +36,23 @@ Run the program:
 │   └── assignment3.png
 │
 └── .gitignore
+
+
+▶️ How to Run
+
+Compile your C program:
+
+gcc filename.c -o output
+
+Run the program:
+
+./output
+
+🎯 Learning Outcomes
+
+- Understanding C programming fundamentals
+- Developing logical thinking
+- Learning debugging techniques
+- Understanding file handling
+- Improving problem-solving skills
+- PPS-Self-Learning/
