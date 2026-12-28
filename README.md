@@ -9,7 +9,7 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 - Course Name: Programming Through Problem Solving (PPS)
 - Branch / Department: CSE
 - Academic Year: 2026-2027
-- GitHub: Your GitHub Profile Link
+- GitHub: https://github.com/satyajeetpatil-1902/PPS-self-learning
 
 📁 Repository Structure
 
