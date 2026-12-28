@@ -5,9 +5,9 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 
 🧑‍🎓 Student Details
 
-- Student Name: Your Name
+- Student Name: Satyajeet Dattatray Patil
 - Course Name: Programming Through Problem Solving (PPS)
-- Branch / Department: Your Branch
+- Branch / Department: CSE
 - Academic Year: 2026-2027
 - GitHub: Your GitHub Profile Link
 
